@@ -15,7 +15,7 @@ Anin Cloud 主要采用常见代理协议生态进行连接，用户需要通过
 
 [Anin Cloud官网注册入口](https://my.faster.pw/?panel=register&invite=m9MgKP2C)
 
-如果访问不了，可以[点击此处](https://aaa.fwh.is/)查看其他可用机场。
+如果访问不了，可以[点击此处](https://wwaann.com/)查看其他可用机场。
 
 # 目录
 
@@ -312,6 +312,6 @@ Anin Cloud 注册入口：
 
 [Anin Cloud官方注册入口](https://my.faster.pw/?panel=register&invite=m9MgKP2C)
 
-如果访问不了，可以[点击此处](https://aaa.fwh.is/)查看其他可用机场。
+如果访问不了，可以[点击此处](https://wwaann.com/)查看其他可用机场。
 
 本文内容根据公开资料整理，仅用于 Anin Cloud 注册入口、套餐信息以及 Anin Cloud使用教程参考。服务内容、价格、节点和客户端支持情况可能随时间调整，请以官网最新公告为准。
